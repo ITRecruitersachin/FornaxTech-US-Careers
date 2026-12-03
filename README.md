@@ -1,94 +1,136 @@
 # FornaxTech US Careers
 
-**Discover Opportunities. Build Your Future.**
+A mobile-friendly careers portal for candidates exploring US-based
+technology opportunities with FornaxTech.
 
-FornaxTech US Careers is a candidate-facing careers portal for exploring technology and leadership opportunities in the US market. Candidates can browse roles, search by title or skills, filter opportunities, and contact the recruiting team to express interest.
+**Live website:**
+https://itrecruitersachin.github.io/FornaxTech-US-Careers/\
+**Recruitment contact:** sachin.r@fornaxtech.com
 
 ## Overview
 
-This repository contains the standalone, mobile-friendly careers website for FornaxTech.
+The portal presents current job requirements, allows candidates to
+search and filter opportunities, read full job descriptions, and prepare
+an application email using their default email application.
 
-### Key features
+The website is a static site hosted with GitHub Pages. Job listings and
+their full descriptions are maintained in `index.html`.
 
-- Responsive layout for desktop, tablet, and mobile devices
-- Searchable opportunity listings
-- Filters for work mode and job category
-- Individual **Express Interest** forms for each opportunity
-- Prefilled email applications addressed to **sachin.r@fornaxtech.com**
-- Candidate fields for name, email, phone, location, LinkedIn profile, relevant experience, US work authorization, and a brief introduction
-- Clear notice that draft opportunity details must be confirmed
+## Current job listings
 
-## Initial opportunity listings
+The current version contains these five requirements:
 
-The initial website includes these draft listings:
+1.  **ML Palantir Foundry / FDE Engineer** --- Remote, USA; full-time,
+    permanent W2; must align with Eastern Time business hours.
+2.  **Salesforce Data 360 Architect** --- Remote, USA; full-time; up to
+    25% travel. Candidates within approximately 90 minutes of Chicago,
+    Detroit, New York or Los Angeles must be available onsite 2--3 days
+    per week; candidates outside those areas may be considered fully
+    remote.
+3.  **Enterprise Architect -- Adobe Experience Cloud & Integrated
+    Services** --- Remote, USA; full-time; occasional travel; no visa
+    sponsorship. Principal Architect / Senior Director-level individual
+    contributor.
+4.  **AI Solutions Engineer** --- Onsite, Silver Spring, Maryland, USA;
+    full-time; 3--5 years preferred; must already be authorized to work
+    in the United States; no sponsorship.
+5.  **Senior Engineer -- Data & Analytics** --- Onsite, Milwaukee,
+    Wisconsin or Chicago, Illinois; full-time; 5+ years; Palantir
+    Foundry experience is mandatory.
 
-1. Salesforce Data 360 Architect
-2. Adobe Enterprise Architect
-3. Adobe & AI Architect
-4. Microsoft Dynamics 365 F&O Manager / Senior Manager
-5. Forward Deployed Engineer — Palantir Foundry
+Job availability and details should be reconfirmed before candidates are
+referred or applications are submitted.
 
-> **Important:** These are initial draft listings based on previously discussed opportunities. Their current availability, client details, job descriptions, work arrangements, compensation, travel expectations, and eligibility requirements must be verified by FornaxTech before publication as active vacancies.
+## Candidate experience
 
-## How candidate applications work
+-   Browse the five listed opportunities.
+-   Search by keywords and filter by work arrangement or job category.
+-   Open **View Full JD** to read the complete job description.
+-   Select **Apply** / **Express Interest** to prepare an email
+    application.
+-   Send the email to `sachin.r@fornaxtech.com`.
+-   Attach a current resume before sending.
 
-1. A candidate selects an opportunity and clicks **Express Interest**.
-2. The candidate completes the inquiry form.
-3. The portal opens the candidate's default email application with the role and entered details prefilled.
-4. The candidate attaches their latest resume and sends the email to **sachin.r@fornaxtech.com**.
+### Application handling
 
-**Application email:** `sachin.r@fornaxtech.com`
-
-This is an email-based workflow. The static website does not upload, store, or process resumes or candidate applications. The candidate must review the email, attach their resume, and send it.
+The current application flow uses a `mailto:` link and opens the
+candidate's default email application. The portal does **not** upload,
+transmit, or store resumes or candidate application data. Candidates
+must attach their resume manually and send the email themselves.
 
 ## Repository structure
 
-```text
+``` text
 FornaxTech-US-Careers/
 ├── index.html
 └── README.md
 ```
 
-## Run locally
+-   `index.html` --- careers portal, styling, job data, full job
+    descriptions, search/filter behavior and email application flow.
+-   `README.md` --- project documentation.
 
-No build tools or package installation are required.
+## Updating job listings
 
-1. Clone or download this repository.
-2. Open `index.html` in a modern web browser.
-3. Test the search, filters, and **Express Interest** form.
+Job content is maintained in `index.html`; there is no separate database
+or recruiter admin dashboard in this version.
 
-## Publish with GitHub Pages
+To update a job:
 
-1. Open the repository's **Settings**.
-2. Select **Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and `/ (root)` folder.
-5. Save and wait for GitHub Pages to publish the site.
+1.  Open the repository on GitHub.
+2.  Open `index.html` and select the edit (pencil) option, or replace
+    the file with an updated version.
+3.  Find the job card data and the corresponding `jobDetails` entry in
+    the JavaScript.
+4.  Update the matching title, location, employment details, summary,
+    search keywords and full JD content. Keep the card and full JD entry
+    aligned.
+5.  Commit the changes to the `main` branch.
+6.  Wait for GitHub Pages to deploy, then refresh the live site.
 
-The public website URL will be shown in the repository's **Pages** settings.
+To add or remove a job, update both the job card markup and the
+corresponding `jobDetails` array so the **View Full JD** action
+continues to open the correct description.
 
-## Updating opportunities
+## Publishing with GitHub Pages
 
-Before publishing or updating a job listing, verify:
+This repository is configured to publish from:
 
-- Whether the role is currently open
-- Approved job title and complete job description
-- Client disclosure permissions
-- Location and work arrangement
-- Employment type and travel expectations
-- Compensation range and benefits, where approved
-- Required technical skills and experience
-- Work authorization and sponsorship requirements
+-   **Source:** Deploy from a branch
+-   **Branch:** `main`
+-   **Folder:** `/ (root)`
 
-When a role is no longer available, update or remove its listing promptly. Do not represent a draft listing as a confirmed vacancy.
+After committing changes to `main`, GitHub Pages publishes the updated
+site at:
 
-## Customization
+https://itrecruitersachin.github.io/FornaxTech-US-Careers/
 
-The current portal is a standalone HTML, CSS, and JavaScript website. Job cards, styling, and application form behavior are maintained in `index.html`.
+No custom domain is required for this GitHub Pages URL. Leave the
+**Custom domain** field blank unless a separately registered domain is
+intentionally configured.
 
-For future versions, the portal can be extended with a job-management interface, a database-backed application workflow, and role status controls. Those capabilities are **not included** in this static version.
+## Branding
 
----
+The portal uses FornaxTech branding and its supplied logo/color
+direction. The logo is embedded in the website HTML, so a separate logo
+asset is not required for the current version.
 
-**FornaxTech US Careers**  
-*Discover Opportunities. Build Your Future.*
+## Important notes
+
+-   Listings reflect the job requirements provided for this portal;
+    confirm that each vacancy remains open before advertising or
+    accepting candidate submissions.
+-   Do not add confidential client information or sensitive candidate
+    information to public job descriptions.
+-   Confirm compensation, client identity, interview process and any
+    other unprovided details with the hiring team before publishing
+    them.
+-   The site is a static candidate-facing portal, not an applicant
+    tracking system (ATS). It does not provide recruiter login,
+    application storage, resume upload, candidate status tracking or a
+    database-backed job editor.
+
+## Maintainer
+
+**FornaxTech US Careers**\
+Recruitment email: **sachin.r@fornaxtech.com**
