@@ -4,7 +4,7 @@ A mobile-friendly careers portal for candidates exploring US-based
 technology opportunities with FornaxTech.
 
 **Live website:**
-https://itrecruitersachin.github.io/FornaxTech-US-Careers/\
+https://itrecruitersachin.github.io/FornaxTech-US-Careers
 **Recruitment contact:** sachin.r@fornaxtech.com
 
 ## Overview
